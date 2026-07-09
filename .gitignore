@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+*.tsbuildinfo
+.DS_Store
+data/finance.db*
+data/uploaded_csv/*
+data/backups/*
+!data/**/.gitkeep

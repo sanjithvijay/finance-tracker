@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  ::selection { background: #d9e5df; }
+  :focus-visible { outline: 2px solid #1F7A5C; outline-offset: 2px; }
+}
+
+@layer components {
+  .card { @apply rounded-lg border border-line bg-white p-5; }
+  .ledger-figure { @apply font-mono tabular-nums; }
+  .btn { @apply rounded-md bg-ink px-4 py-2 text-sm font-medium text-paper hover:bg-pine transition-colors disabled:opacity-50; }
+  .btn-quiet { @apply rounded-md border border-line px-3 py-1.5 text-sm hover:border-mist transition-colors; }
+  .input { @apply rounded-md border border-line bg-white px-3 py-1.5 text-sm focus:border-pine; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
